@@ -1,5 +1,11 @@
 # Homebrew tap
 
+Homebrew 7 loads casks only from taps you trust. Trust this one once:
+
+```sh
+brew trust tobynoskillson/tap
+```
+
 ```sh
 brew install --cask tobynoskillson/tap/vella
 ```
