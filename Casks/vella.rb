@@ -1,6 +1,6 @@
 cask "vella" do
-  version "2.2.3"
-  sha256 "0069edcc82b79e65108ef4a3ffaebb37ccd922638936f5a105b4eaa59a835a9a"
+  version "2.2.4"
+  sha256 "acdd640fe3dc0b3d4a2a143463a8695ff636466b0a77ff8cf43d0632ee78f3b2"
 
   url "https://github.com/TobyNoSkillSon/Vella/releases/download/v#{version}/Vella-#{version}-arm64.zip"
   name "Vella"
