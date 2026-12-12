@@ -1,6 +1,6 @@
 cask "arsenal" do
-  version "1.0.5"
-  sha256 "a7748efaebd8c0591ed11fb2cdceef3cf90a69e28aa6da1d30d0a17abe86b9cc"
+  version "1.0.6"
+  sha256 "c41b01bc0befe8746fda0e6344c15537eded0b61cf7a2a3ccbc9fdba8703c795"
 
   url "https://github.com/TobyNoSkillSon/Arsenal/releases/download/v#{version}/Arsenal-#{version}-arm64.zip"
   name "Arsenal"
